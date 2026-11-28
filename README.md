@@ -63,3 +63,31 @@ Things to try:
 
 Marco won't change your goals or touch logged meals without your OK, and he'll send you
 to a doctor rather than push a deficit if something sounds off.
+
+---
+
+# Ansel, your photography coach
+
+Ansel coaches you on your new hobby and your Ricoh GR IV.
+
+- **Lesson plan:** https://claude.ai/artifact/ViUQLFNjZ3PBjSTd65fijf (GR IV 8-Week Plan,
+  saves your ticks and notes itself)
+- **Manual:** `ansel/tools/manual.sh grep "<feature>"` downloads and searches the official
+  GR IV manual (the text is cached locally, not committed, since it's copyrighted)
+- **Talk to him:** "Ansel, ..." in any session, or `claude --agent ansel`.
+
+Things to try:
+- "Ansel, where am I in the lesson plan and what should I shoot this weekend?"
+- "Settings for my kid's game at night?"
+- "How do I set up Snap focus at 2 m?"
+- "Here are 5 shots from today. Which is the keeper?"
+
+| Path | What it is |
+|---|---|
+| `ansel/SKILL.md` | Persona, workflow, hard rules |
+| `ansel/skills/manual-lookup/` | How he checks the manual before any menu answer |
+| `ansel/skills/lesson-plan/` | Reading and updating the 8-week plan artifact |
+| `ansel/skills/photo-review/` | How he critiques your photos |
+| `ansel/memory/profile.md` | Your gear, level, style, editing setup |
+| `ansel/memory/camera.md` | GR IV specs, your settings, dust notes, plan errata |
+| `ansel/memory/progress.md` | Dated lesson and test-result log |

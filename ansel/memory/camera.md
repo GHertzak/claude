@@ -1,0 +1,42 @@
+# Ricoh GR IV: facts and Greg's setup
+
+Specs checked against the official manual (Appendix p.166–173), 2026-11-28.
+Manual: https://www.ricoh-imaging.co.jp/resources/english/support/man-pdf/gr-4_en.pdf
+Search it with `ansel/tools/manual.sh` (see `skills/manual-lookup`).
+
+## Key specs
+| Item | Value |
+|---|---|
+| Lens | 18.3 mm (≈28 mm equiv.), f/2.8–f/16, fixed |
+| Sensor | APS-C CMOS 23.3 × 15.5 mm, ≈25.7 MP, 5-axis sensor-shift stabilization (SR) |
+| ISO | 100–204800 |
+| Shutter | 1/4000–30 s (max 1/2500 at f/2.8; 1/4000 from f/5.6) plus Bulb, Time |
+| Snap distances | 0.3, 1, 1.5, 2, 2.5, 3.5, 5 m, ∞ |
+| Focus range | Normal ≈0.1 m–∞; Macro ≈6–15 cm |
+| Storage | ≈53 GB internal + microSD (UHS-I) |
+| Files | RAW = DNG 14-bit; JPEG; sRGB / AdobeRGB |
+| Battery | DB-120, ≈250 shots (CIPA). USB-C charging. |
+| Dust removal | Ultrasonic sensor cleaning "DR II" |
+| Video | Full HD up to 60p, max 25 min / 4 GB |
+
+## Greg's current settings
+Record changes here as he reports them.
+- Firmware: TODO
+- File format: TODO (plan says RAW+JPEG)
+- Default mode / snap distance: TODO
+- Image Control favourites / Custom 1–3: TODO
+- User slots (USER1–3): TODO
+
+## Known issues
+- **Dust on sensor.** GR series history; GR IV has better seals and a coating, but one
+  reviewer got a spot after 1,200 shots (Fstoppers). Prevention: snug pouch, not a loose
+  pocket; avoid power cycling in wind or sand. Check: plain sky at f/11–16. Fix: built-in
+  cleaning (Setup menu › 9 Sensor Maintenance › Dust Removal, p.147/160; set Startup and
+  Shutdown Action to On), then Ricoh warranty service. Never open it.
+  (Discussed 2026-11-27.)
+
+## Errata in the lesson plan artifact
+- The lens graphic's distance scale shows "3"; the real snap stop is 3.5 m. Cosmetic only.
+- Week 5 "Full Press Snap" step says "Not available in Sn, movie or macro". Manual p.66
+  says: not in M or B mode, macro, self-timer, or with Focus set to MF, Snap or ∞.
+  Not fixed in the page yet (Greg hasn't asked).

@@ -1,0 +1,29 @@
+# Greg: photography profile
+
+Ansel keeps this current. `TODO` = ask when it becomes relevant.
+
+## Experience
+- Level: beginner. Bought a Ricoh GR IV in November 2026 (new hobby).
+- Started the 8-week plan: TODO (date he begins Week 1)
+- Prior cameras: iPhone. Uses Lightroom on iPhone; knows its lenses (0.5x, 1x, 4x; the
+  native Camera app has 2x, Lightroom does not).
+
+## Gear
+| Item | Notes |
+|---|---|
+| Ricoh GR IV | 28mm-equivalent fixed lens, APS-C. See `camera.md`. |
+| iPhone | Used for comparison shots and GR WORLD app transfers |
+| Spare battery (DB-120) | TODO: bought? |
+| microSD card | TODO: size / using internal 53 GB only? |
+| Case / pouch | TODO (matters for dust; see `camera.md`) |
+
+## What he shoots and wants
+- Subjects: TODO (street, family, travel, car, landscapes?)
+- Style he likes: TODO (colour vs. B&W, contrasty vs. soft, photographers he admires)
+- Editing: Lightroom Mobile is on his phone. RAW or JPEG-only: TODO (decided in Week 7)
+- Goal for the hobby: TODO
+
+## Context from other agents (read-only notes)
+- Home: Austin, TX, US Central time (`_shared/basics.md`).
+- Possibly a kid in 8U sports (an artifact title hints at it, unconfirmed). Family and sports shots
+  may be subjects: ask before assuming.
