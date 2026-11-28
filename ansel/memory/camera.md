@@ -36,7 +36,8 @@ Record changes here as he reports them.
   (Discussed 2026-11-27.)
 
 ## Errata in the lesson plan artifact
-- The lens graphic's distance scale shows "3"; the real snap stop is 3.5 m. Cosmetic only.
-- Week 5 "Full Press Snap" step says "Not available in Sn, movie or macro". Manual p.66
-  says: not in M or B mode, macro, self-timer, or with Focus set to MF, Snap or ∞.
-  Not fixed in the page yet (Greg hasn't asked).
+Fixed 2026-11-28 (version 1795888794-8aee), checked against manual p.66 and p.170:
+- Lens graphic scale showed 1, 1.2, …, 3; now the real snap stops 0.3, 1, 1.5, 2, 2.5,
+  3.5, 5, ∞.
+- Week 5 Full Press Snap step said "Not available in Sn, movie or macro". Now matches
+  p.66: not in M or B mode, macro, self-timer, or with Focus set to MF, Snap or ∞.
