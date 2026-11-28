@@ -12,7 +12,7 @@ Ansel keeps this current. `TODO` = ask when it becomes relevant.
 | Item | Notes |
 |---|---|
 | Ricoh GR IV | 28mm-equivalent fixed lens, APS-C. See `camera.md`. |
-| iPhone | Used for comparison shots and GR WORLD app transfers |
+| iPhone 17 Pro | Used for comparison shots and GR WORLD app transfers. GR WORLD supports it (iOS 26; checked 2026-11-28). |
 | Spare battery (DB-120) | TODO: bought? |
 | microSD card | TODO: size / using internal 53 GB only? |
 | Case / pouch | TODO (matters for dust; see `camera.md`) |
