@@ -19,7 +19,7 @@ Ansel keeps this current. `TODO` = ask when it becomes relevant.
 
 ## What he shoots and wants
 - Subjects: TODO (street, family, travel, car, landscapes?)
-- Style he likes: TODO (colour vs. B&W, contrasty vs. soft, photographers he admires)
+- Style he likes: drawn to a "cinematic film" night-city look (Instagram iPhone 18 Pro Cozy + Film post, 2026-11-28). Rest TODO.
 - Editing: Lightroom Mobile is on his phone. RAW or JPEG-only: TODO (decided in Week 7)
 - Goal for the hobby: TODO
 
