@@ -28,9 +28,13 @@ Record changes here as he reports them.
 - User slots (USER1–3): TODO
 
 ## GR WORLD Image Control (checked 2026-11-29, Ricoh's GR WORLD page)
-- The app can build an Image Control and write it to Custom 1, 2 or 3 on the camera.
-  Needs GR IV firmware 1.04 or later. It can also save a look from a GR IV photo and
-  share looks by link or QR code. Greg sees the Image Control screen in his app.
+- The app CANNOT build a look from scratch or edit sliders (corrected 2026-11-29; I had
+  told Greg it could). The only way in: shoot a GR IV photo with the look, then in the app
+  Import images › open the photo › Image Control icon (top right) › name › Save. It lands in
+  My Gallery. Then write it: home › Image Control › Custom 1/2/3 › pick › Change.
+- An empty list says "There is no Image Control" until you save one (Greg saw this).
+- Needs firmware 1.04+. Shared links/QR need a RICOH GR ID (from the Q&A, not verified word for word).
+- Use: a library of more than 3 named looks, swapped into Custom 1–3, and sharing.
 
 ## Known issues
 - **Dust on sensor.** GR series history; GR IV has better seals and a coating, but one
