@@ -24,7 +24,7 @@ Record changes here as he reports them.
 - Firmware: TODO
 - File format: TODO (plan says RAW+JPEG)
 - Default mode / snap distance: TODO
-- Image Control favourites / Custom 1–3: TODO
+- Image Control favourites / Custom 1–3: TODO. Trying 3 recipes from 2026-11-29 (see progress.md).
 - User slots (USER1–3): TODO
 
 ## Known issues

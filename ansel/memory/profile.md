@@ -4,7 +4,7 @@ Ansel keeps this current. `TODO` = ask when it becomes relevant.
 
 ## Experience
 - Level: beginner. Bought a Ricoh GR IV in November 2026 (new hobby).
-- Started the 8-week plan: TODO (date he begins Week 1)
+- Started the 8-week plan: 2026-11-29. Finished Week 1 the same day.
 - Prior cameras: iPhone. Uses Lightroom on iPhone; knows its lenses (0.5x, 1x, 4x; the
   native Camera app has 2x, Lightroom does not).
 

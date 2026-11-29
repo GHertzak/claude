@@ -3,6 +3,13 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-11-29 (later)
+- Week 1 done in one day: 9 of 9 ticked. Week 2 started (Learn 1 of 2 ticked). No notes yet.
+- Wants to set a "vibe" now, ahead of Week 7. Gave 3 starting recipes (Night City Cinema,
+  Warm Film, Gritty B&W), based on his cinematic night-city taste. Not yet tried.
+  Coaching line: recipes are fine, but Week 2 (get closer) still matters more.
+- Next: he tries the recipes, reports which he keeps; then record them in camera.md.
+
 ## 2026-11-29
 - Week 1: ticked "Pair GR WORLD with iPhone" (1 of 9). Current week: 1.
 - Lesson plan page broke ("looks all weird"): its self-save kept only document.head and
