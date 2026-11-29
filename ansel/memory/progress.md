@@ -3,6 +3,13 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-11-29 (evening)
+- Tried to delete one image; all images were wiped. Likely picked Delete All Images
+  instead of Delete 1 Image (p.103), or Format (p.47). Unconfirmed which, and whether
+  card or internal memory. Gave correct one-image steps, Protect (p.105), and recovery
+  options (stop shooting on the card; PhotoRec for microSD; check GR WORLD copies).
+- Next: confirm which option and which memory; recover if on card.
+
 ## 2026-11-29 (later)
 - Week 1 done in one day: 9 of 9 ticked. Week 2 started (Learn 1 of 2 ticked). No notes yet.
 - Wants to set a "vibe" now, ahead of Week 7. Gave 3 starting recipes (Night City Cinema,
