@@ -20,7 +20,13 @@ Ansel keeps this current. `TODO` = ask when it becomes relevant.
 ## What he shoots and wants
 - Subjects: TODO (street, family, travel, car, landscapes?)
 - Style he likes: drawn to a "cinematic film" night-city look (Instagram iPhone 18 Pro Cozy + Film post, 2026-11-28). Rest TODO.
-- Editing: Lightroom Mobile is on his phone. RAW or JPEG-only: TODO (decided in Week 7)
+- Computer: Mac (Greg, 2026-11-29).
+- Editing: Lightroom Classic on the Mac (set up 2026-11-29; keep the Creative Cloud app, it
+  handles licensing and updates). Lightroom Mobile on the iPhone too.
+- Library: photos live in a folder on an external HD; catalog on the Mac's internal drive
+  (recommended 2026-11-29, not yet confirmed what he chose). Import with Add for files
+  already on the HD, Copy for new imports from the camera.
+- Shoots RAW + JPEG (Greg, 2026-11-29). Whether he keeps both long-term: decide in Week 7.
 - Goal for the hobby: TODO
 
 ## Context from other agents (read-only notes)

@@ -22,7 +22,7 @@ Search it with `ansel/tools/manual.sh` (see `skills/manual-lookup`).
 ## Greg's current settings
 Record changes here as he reports them.
 - Firmware: 1.21 (Greg, 2026-11-29; he says latest). GR WORLD Image Control needs 1.04+.
-- File format: TODO (plan says RAW+JPEG)
+- File format: RAW (DNG) + JPEG (Greg, 2026-11-29).
 - Default mode / snap distance: TODO
 - Image Control favourites / Custom 1–3: TODO. Trying 3 recipes from 2026-11-29 (see progress.md).
 - User slots (USER1–3): TODO
