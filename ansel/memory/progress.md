@@ -7,6 +7,8 @@ what he did, test results, the recurring problem, next focus.
 - Set up Lightroom Classic on his Mac. Photos go to a folder on an external HD. Walked
   through catalog location, Add vs Copy, smart previews, RAW+JPEG pairing, ejecting
   the drive, backups.
+- Asked if LrC needs to be told the camera: no, it reads it from each file. Pointed him
+  to Enable Profile Corrections and the Profile browser as the only camera-related steps.
 - Next: confirm where the catalog lives and how he handles RAW+JPEG pairs.
 
 ## 2026-11-29 (evening)
