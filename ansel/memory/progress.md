@@ -10,6 +10,10 @@ what he did, test results, the recurring problem, next focus.
   `<style id="css">` explicitly. First rebuild used new CSS (Greg: "doesn't look the
   same"); restored the original CSS from session 01CrN6N3vqVwb5XugD7ugPxb's transcript
   (version 1795911808-755a). Tick kept.
+- Then Greg ticked "Where photos go" (Week 1: 2 of 9) and the page went black: the
+  self-save triggers a live update that swaps the page in place without rerunning the
+  script. Wrapped the script in gr4Start() booted via claude.hot.ready (version
+  1795914236-7c61). Not yet confirmed on his phone.
 
 ## 2026-11-28
 - Fixed two lesson-plan errors (snap scale, Full Press Snap limits). Progress still 0%.

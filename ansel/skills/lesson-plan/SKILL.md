@@ -41,6 +41,9 @@ manual pages. Plus ongoing habits and a searchable manual quick reference.
 - The page's CSS lives in `<style id="css">` and `buildDoc()` re-emits it, the title and
   the font link by hand. Never make `buildDoc()` copy `document.head`: the publish
   skeleton keeps the page's styles in the body, so that wiped the styles once (2026-11-29).
+- The `#app` script is one function, `gr4Start(boot)`, booted through `claude.hot.ready`.
+  A self-save swaps the open page in place without rerunning scripts; without that hook
+  the page goes blank (2026-11-29). Keep `gr4Start` safe to call twice.
 - Known errors: see "Errata" in `ansel/memory/camera.md`.
 
 ## Coaching around it
