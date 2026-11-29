@@ -38,6 +38,9 @@ manual pages. Plus ongoing habits and a searchable manual quick reference.
   publish to the same `url`. If a publish is refused because the page changed, merge onto
   the newer version; never `force`.
 - Verify any new "how" step against the manual (manual-lookup) before adding it.
+- The page's CSS lives in `<style id="css">` and `buildDoc()` re-emits it, the title and
+  the font link by hand. Never make `buildDoc()` copy `document.head`: the publish
+  skeleton keeps the page's styles in the body, so that wiped the styles once (2026-11-29).
 - Known errors: see "Errata" in `ansel/memory/camera.md`.
 
 ## Coaching around it
