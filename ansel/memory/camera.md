@@ -27,6 +27,11 @@ Record changes here as he reports them.
 - Image Control favourites / Custom 1–3: TODO. Trying 3 recipes from 2026-11-29 (see progress.md).
 - User slots (USER1–3): TODO
 
+## GR WORLD Image Control (checked 2026-11-29, Ricoh's GR WORLD page)
+- The app can build an Image Control and write it to Custom 1, 2 or 3 on the camera.
+  Needs GR IV firmware 1.04 or later. It can also save a look from a GR IV photo and
+  share looks by link or QR code. Greg sees the Image Control screen in his app.
+
 ## Known issues
 - **Dust on sensor.** GR series history; GR IV has better seals and a coating, but one
   reviewer got a spot after 1,200 shots (Fstoppers). Prevention: snug pouch, not a loose
