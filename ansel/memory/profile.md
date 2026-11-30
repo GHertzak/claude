@@ -14,7 +14,7 @@ Ansel keeps this current. `TODO` = ask when it becomes relevant.
 | Ricoh GR IV | 28mm-equivalent fixed lens, APS-C. See `camera.md`. |
 | iPhone 17 Pro | Used for comparison shots and GR WORLD app transfers. GR WORLD supports it (iOS 26; checked 2026-11-28). |
 | Spare battery (DB-120) | Bought (Greg, 2026-11-30). |
-| Squarehood "Glass" hood (v1) | Bought 2026-11-30 for the low profile and look. Glass front, bayonet on the ring-cap mount, pinch cap. Clear or Haze: TODO. |
+| Squarehood "Glass" hood (v1) | Bought 2026-11-30 for the low profile and look. Glass front, bayonet on the ring-cap mount, pinch cap. Clear glass (Greg, 2026-11-30). |
 | microSD card | TODO: size / using internal 53 GB only? |
 | Case / pouch | TODO (matters for dust; see `camera.md`) |
 
