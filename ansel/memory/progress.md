@@ -7,6 +7,8 @@ what he did, test results, the recurring problem, next focus.
 - Asked about Squarehood GR IV Glass hood (€75, bayonet on the ring-cap mount, Clear
   or Haze 10% bloom; sold out when checked). Advice: not yet; if bought, Clear not Haze.
   Ricoh's own route is GA-3 adapter + 49 mm filter (manual p.155).
+  Compared V2 (€85, 33 g, deep rounded-square, glass recessed) vs Glass (€75, low and
+  wide, glass near flush). Leaned V2 for night flare + scratch protection. Both sold out.
 - LrC: explained where edits live (catalog, non-destructive), RAW+JPEG pairing setting,
   syncing to the iPhone. Phone→Classic sync works; Classic→phone didn't because his
   photos were in no collection. Explained catalog vs folder vs collection.
