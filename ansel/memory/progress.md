@@ -3,6 +3,12 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-11-30
+- LrC: explained where edits live (catalog, non-destructive), RAW+JPEG pairing setting,
+  syncing to the iPhone. Phone→Classic sync works; Classic→phone didn't because his
+  photos were in no collection. Explained catalog vs folder vs collection.
+- Next: he makes a synced collection; confirm photos reach the phone.
+
 ## 2026-11-29 (night)
 - Set up Lightroom Classic on his Mac. Photos go to a folder on an external HD. Walked
   through catalog location, Add vs Copy, smart previews, RAW+JPEG pairing, ejecting
