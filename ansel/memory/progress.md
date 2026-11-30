@@ -9,6 +9,10 @@ what he did, test results, the recurring problem, next focus.
   Ricoh's own route is GA-3 adapter + 49 mm filter (manual p.155).
   Compared V2 (€85, 33 g, deep rounded-square, glass recessed) vs Glass (€75, low and
   wide, glass near flush). Leaned V2 for night flare + scratch protection. Both sold out.
+  Greg bought the v1 Glass anyway (low profile, likes the look) and a spare battery.
+  Watch: flare from street lights at night; fingerprints on the near-flush glass.
+- Asked about the top-middle slot: hot shoe (manual p.70). Ricoh flash GF-2 only
+  officially; otherwise single X-contact flashes ≤20 V. Mostly used for a viewfinder.
 - LrC: explained where edits live (catalog, non-destructive), RAW+JPEG pairing setting,
   syncing to the iPhone. Phone→Classic sync works; Classic→phone didn't because his
   photos were in no collection. Explained catalog vs folder vs collection.
