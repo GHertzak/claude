@@ -18,6 +18,12 @@ what he did, test results, the recurring problem, next focus.
   photos were in no collection. Explained catalog vs folder vs collection.
 - Next: he makes a synced collection; confirm photos reach the phone.
 
+## 2026-11-30
+- Photos coming out black at mid-day. Explained ISO; set ISO AUTO (A2 menu › ISO Setting, p.69),
+  ISO 100–200 for fixed daylight. Told him ISO alone rarely makes a frame fully black: likely
+  M mode with fast shutter/small aperture, or exposure comp at −5 (p.53). Cause unconfirmed.
+- Next: he reports mode dial letter and the shutter/aperture/± on screen.
+
 ## 2026-11-29 (night)
 - Set up Lightroom Classic on his Mac. Photos go to a folder on an external HD. Walked
   through catalog location, Add vs Copy, smart previews, RAW+JPEG pairing, ejecting
