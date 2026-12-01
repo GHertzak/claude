@@ -10,7 +10,8 @@ what he did, test results, the recurring problem, next focus.
   in background), sync only a small collection. First sync of many 25 MP DNGs is slow by
   design. Stuck count: Prefs › Lightroom Sync, hold Option → Rebuild Sync Data (from
   memory, not verified this session). Unknown: photo count, what the status says.
-- Next: he reports the cloud-icon status text and how many photos are in the collection.
+- Only 6 photos, so it should take about a minute: something is stuck, not slow.
+- Next: he reports the cloud-icon status text.
 
 ## 2026-11-30
 - Asked about Squarehood GR IV Glass hood (€75, bayonet on the ring-cap mount, Clear
