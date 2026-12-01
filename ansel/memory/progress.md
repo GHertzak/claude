@@ -3,6 +3,18 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-12-01 (review)
+- First photo review: 5 shots. EXIF on 3 (all 2026-11-30, LR iOS edits): camper Av
+  f/5.6 1/2000 ISO 200; crack panel Av f/5.6 1/30 ISO 4000 (indoors); bottle-brush
+  trees Tv 1/200 f/4 ISO 200 +0.7. Mug and bowl (R0028/29) had no EXIF.
+- Ranked: camper > trees > crack > mug > bowl. Clear jump from "object on a table"
+  (R28/29) to light-led frames (R44-53). He already shoots Av/Tv, not P.
+- Strength: sees light and shadow (hard noon shadow, side-lit trees). Exposure fine on
+  all 3 with EXIF, so the "black photos" problem looks gone (cause still unconfirmed).
+- Patterns to watch: subject centred with empty space around it; cluttered
+  backgrounds (mug); flat light on early shots. Tv for still life is an odd pick (Av).
+- Plan: Week 2 at 1 of 8 (only Learn ticked). Next: the "two steps closer" pairs.
+
 ## 2026-12-01
 - LrC→cloud sync very slow. Gave checklist: read the cloud icon status (top right),
   keep LrC open + Mac awake + external HD plugged in (LrC builds a Smart Preview per
