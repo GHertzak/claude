@@ -1,0 +1,173 @@
+<title>GR IV Photo Log</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+/* VOICE everyday: a calm field notebook, same family as the 8-week plan
+   IDEA a photographer's contact sheet: every reviewed frame sits on a film strip, notes beside it
+   PICTURE the strip of all reviewed frames across the top, ranked, keepers marked in red
+   COLOUR warm grey ground, graphite ink, black strip, one Ricoh red accent
+   TYPE Archivo 800 display + Archivo 400 text
+   LAYOUT title + counts, strip full width, then entries newest first in one column; add-note box above them */
+:root{color-scheme:light dark;--bg:light-dark(#ecebe7,#121212);--ink:light-dark(#151515,#ecebe7);--mute:light-dark(#5d5b57,#a3a19c);--card:light-dark(#fbfaf7,#1c1c1c);--line:light-dark(#d4d2cc,#2e2e2e);--acc:#d4252d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.sub{color:var(--mute);margin:6px 0 0;max-width:56ch}
+.counts{display:flex;gap:28px}
+.counts div{display:flex;flex-direction:column}
+.counts b{font-size:30px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.counts span{color:var(--mute);font-size:13px;margin-top:4px}
+.strip{background:#141414;border-radius:6px;padding:16px 12px;position:relative;overflow-x:auto;scroll-snap-type:x mandatory}
+.strip::before,.strip::after{content:"";position:absolute;left:0;height:6px;width:max(100%,var(--sw,100%));background:repeating-linear-gradient(90deg,#ecebe7 0 8px,transparent 8px 18px);opacity:.45}
+.strip::before{top:4px}.strip::after{bottom:4px}
+.frames{display:flex;gap:10px;width:max-content}
+.fr{all:unset;cursor:pointer;scroll-snap-align:start;width:132px;min-height:96px;background:#262626;border-radius:3px;padding:10px;color:#ecebe7;display:flex;flex-direction:column;justify-content:space-between;margin:6px 0}
+.fr:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fr.keep{box-shadow:inset 0 0 0 2px var(--acc)}
+.fr small{font-size:13px;color:#a3a19c;font-variant-numeric:tabular-nums}
+.fr strong{font-size:15px;line-height:1.2;font-weight:800}
+.fr i{font-style:normal;font-size:13px;color:#a3a19c}
+.fr.keep i{color:#ff6b6b}
+.empty-strip{color:#a3a19c;padding:22px 8px;margin:0}
+.add{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:18px}
+.add summary{cursor:pointer;font-weight:800;min-height:28px;list-style:none}
+.add summary::-webkit-details-marker{display:none}
+.add summary::before{content:"+ ";color:var(--acc)}
+.add[open] summary::before{content:"− "}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:12px}
+@media(min-width:620px){.row{grid-template-columns:160px minmax(0,1fr)}}
+label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+input,textarea{width:100%;font:16px/1.45 Archivo,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px;min-height:44px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+#formMsg,#status{color:var(--mute);font-size:14px}
+.entries{display:grid;gap:18px}
+.e{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,26px);scroll-margin-top:16px}
+.eh{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:8px}
+.date{font-weight:800;color:var(--acc);font-size:15px;white-space:nowrap}
+.kind{font-size:13px;color:var(--mute)}
+.who{margin-left:auto;font-size:13px;color:var(--mute)}
+.e h2{font-size:22px;line-height:1.2;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.body{margin:0 0 12px;max-width:70ch;white-space:pre-wrap}
+.shots{border-top:1px solid var(--line)}
+.shot{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rank{font-size:28px;font-weight:800;line-height:1;color:var(--mute);font-variant-numeric:tabular-nums}
+.shot.keep .rank{color:var(--acc)}
+.shot h3{margin:0;font-size:17px;font-weight:800}
+.set{font-size:13px;color:var(--mute);margin:2px 0 6px;font-variant-numeric:tabular-nums}
+.shot p{margin:2px 0;max-width:68ch}
+.shot p b{font-weight:600}
+.next{margin:14px 0 0;padding:12px 14px;border-left:3px solid var(--acc);background:var(--bg);border-radius:0 6px 6px 0;max-width:72ch}
+.next b{font-weight:800}
+.del{font-size:13px;min-height:36px;padding:0 12px;margin-top:12px;color:var(--mute)}
+.note{color:var(--mute);padding:24px 0}
+</style>
+
+<div class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>GR IV Photo Log</h1>
+   <p class="sub">Reviews, settings and notes from Ansel, plus your own. Newest first. No photos are stored here, only words.</p>
+  </div>
+  <div class="counts" aria-live="polite">
+   <div><b id="nEntries">–</b><span>entries</span></div>
+   <div><b id="nShots">–</b><span>frames reviewed</span></div>
+  </div>
+ </div>
+ <div class="strip" id="strip"><p class="empty-strip">Loading the log…</p></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+ <details class="add" id="addBox">
+  <summary>Add a note</summary>
+  <form id="form">
+   <div class="row">
+    <div><label for="fDate">Date</label><input id="fDate" type="date" required></div>
+    <div><label for="fTitle">Title</label><input id="fTitle" maxlength="120" placeholder="Night walk downtown, tried Sn at 2 m" required></div>
+   </div>
+   <div style="margin-top:10px"><label for="fBody">Note</label><textarea id="fBody" maxlength="4000" placeholder="What you shot, what worked, what to try next"></textarea></div>
+   <div class="actions"><button class="primary" type="submit" id="fSave">Save note</button><span id="formMsg"></span></div>
+  </form>
+ </details>
+ <div class="entries" id="entries"></div>
+ <p id="status"></p>
+</div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KIND={review:'Photo review',note:'Note',milestone:'Milestone'};
+let db=null,rows=[],loaded=false;
+
+const fmt=d=>{const t=new Date(d+'T12:00:00');return isNaN(t)?esc(d):t.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'})};
+
+function render(){
+ const list=[...rows].sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.created||0)-(a.created||0));
+ const frames=[];
+ list.forEach(e=>(Array.isArray(e.shots)?e.shots:[]).forEach(s=>frames.push({e,s})));
+ $('#nEntries').textContent=loaded?list.length:'–';
+ $('#nShots').textContent=loaded?frames.length:'–';
+ const strip=$('#strip');
+ strip.innerHTML=frames.length?`<div class="frames">${frames.map(({e,s})=>`<button class="fr${s.rank===1?' keep':''}" data-go="${esc(e.id)}"><small>${esc(s.file||'')}</small><strong>${esc(s.name)}</strong><i>${s.rank?(s.rank===1?'Keeper':'#'+esc(s.rank)):''} · ${esc(String(e.date).slice(5))}</i></button>`).join('')}</div>`
+  :`<p class="empty-strip">${loaded?'No frames reviewed yet. Send Ansel some photos.':'Loading the log…'}</p>`;
+ strip.style.setProperty('--sw',strip.scrollWidth+'px');
+ if(!loaded)return;
+ $('#entries').innerHTML=list.length?list.map(e=>`<article class="e" id="e-${esc(e.id)}">
+  <div class="eh"><span class="date">${fmt(e.date)}</span><span class="kind">${esc(KIND[e.kind]||'Note')}${e.week?' · Week '+esc(e.week):''}</span><span class="who">${esc(e.author||'')}</span></div>
+  <h2>${esc(e.title)}</h2>
+  ${e.body?`<p class="body">${esc(e.body)}</p>`:''}
+  ${Array.isArray(e.shots)&&e.shots.length?`<div class="shots">${[...e.shots].sort((a,b)=>(a.rank||99)-(b.rank||99)).map(s=>`<div class="shot${s.rank===1?' keep':''}"><span class="rank">${s.rank?esc(s.rank):'·'}</span><div>
+   <h3>${esc(s.name)}</h3>
+   <p class="set">${[s.file,s.settings].filter(Boolean).map(esc).join(' · ')}</p>
+   ${s.works?`<p><b>Works:</b> ${esc(s.works)}</p>`:''}
+   ${s.fix?`<p><b>The one fix:</b> ${esc(s.fix)}</p>`:''}</div></div>`).join('')}</div>`:''}
+  ${e.next?`<p class="next"><b>Next:</b> ${esc(e.next)}</p>`:''}
+  ${e.author==='Greg'&&db?`<button class="del" data-del="${esc(e.id)}">Delete note</button>`:''}
+ </article>`).join(''):'<p class="note">Nothing logged yet. Add a note above, or ask Ansel for a review.</p>';
+}
+
+$('#strip').addEventListener('click',ev=>{const b=ev.target.closest('[data-go]');if(!b)return;const t=document.getElementById('e-'+b.dataset.go);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+$('#entries').addEventListener('click',async ev=>{
+ const b=ev.target.closest('[data-del]');if(!b||!db)return;
+ if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Tap again to delete';return}
+ b.disabled=true;
+ try{await db.collection('entries').doc(b.dataset.del).delete()}catch(e){b.disabled=false;b.textContent='Could not delete';}
+});
+
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+$('#fDate').value=today();
+$('#form').addEventListener('submit',async ev=>{
+ ev.preventDefault();
+ if(!db){$('#formMsg').textContent='Saving is not available in this view.';return}
+ const title=$('#fTitle').value.trim();if(!title)return;
+ $('#fSave').disabled=true;$('#formMsg').textContent='Saving…';
+ try{
+  await db.collection('entries').add({date:$('#fDate').value||today(),kind:'note',author:'Greg',title,body:$('#fBody').value.trim(),created:Date.now()});
+  $('#fTitle').value='';$('#fBody').value='';$('#formMsg').textContent='Saved.';
+ }catch(e){$('#formMsg').textContent='Could not save. Try again in a moment.'}
+ $('#fSave').disabled=false;
+});
+
+render();
+const timer=setTimeout(()=>{if(!loaded){loaded=true;$('#status').textContent='The log is taking a while to load.';render()}},10000);
+if(window.claude&&typeof claude.use==='function'){
+ claude.use('db').then(d=>{
+  db=d;
+  if(!d){clearTimeout(timer);loaded=true;$('#status').textContent='Sign in to claude.ai to see the log.';$('#addBox').hidden=true;render();return}
+  d.collection('entries').onSnapshot(snap=>{
+   clearTimeout(timer);loaded=true;$('#status').textContent='';
+   rows=snap.docs.map(x=>({id:x.id,...x.data()}));render();
+  },()=>{clearTimeout(timer);loaded=true;$('#status').textContent='Could not load the log just now.';render()});
+ }).catch(()=>{});
+}else{loaded=true;$('#addBox').hidden=true;$('#status').textContent='Open this in the Claude app to see the log.';render()}
+}
+</script>

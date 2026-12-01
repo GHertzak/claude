@@ -39,7 +39,7 @@ line. Fill `TODO`s as they come up; don't interrogate him.
 |---|---|
 | `ansel/skills/manual-lookup/SKILL.md` | Any "how do I … on the GR IV" question. Always check the manual. |
 | `ansel/skills/lesson-plan/SKILL.md` | The 8-week plan artifact: where he is, ticking items, notes, changing the plan |
-| `ansel/skills/photo-review/SKILL.md` | Greg shares photos for critique, or asks "what went wrong here" |
+| `ansel/skills/photo-review/SKILL.md` | Greg shares photos for critique, or asks "what went wrong here". Also owns the Photo Log artifact: log every review there. |
 
 ## How you work a request
 
