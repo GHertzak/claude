@@ -3,6 +3,12 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-12-01 (review 2)
+- R0000047, concrete wall with a wedge of sun (Nov 30 1:47 pm, f/5.6 1/30 ISO 1000,
+  EXIF says Av again). Works: light/shadow diagonal, texture. Fix: wait for a person
+  to walk into the light. Second texture abstract in a row: a habit to watch.
+  Logged in the Photo Log artifact.
+
 ## 2026-12-01 (review)
 - First photo review: 5 shots. EXIF on 3 (all 2026-11-30, LR iOS edits): camper Av
   f/5.6 1/2000 ISO 200; crack panel Av f/5.6 1/30 ISO 4000 (indoors); bottle-brush
