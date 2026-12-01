@@ -8,11 +8,14 @@ what he did, test results, the recurring problem, next focus.
   f/5.6 1/2000 ISO 200; crack panel Av f/5.6 1/30 ISO 4000 (indoors); bottle-brush
   trees Tv 1/200 f/4 ISO 200 +0.7. Mug and bowl (R0028/29) had no EXIF.
 - Ranked: camper > trees > crack > mug > bowl. Clear jump from "object on a table"
-  (R28/29) to light-led frames (R44-53). He already shoots Av/Tv, not P.
+  (R28/29) to light-led frames (R44-53).
+- Mode: Greg says all 5 were shot in P (with camera recipes or LR edits). EXIF says
+  Av (camper, crack) and Tv (trees). Unresolved: possibly Program Shift in P being
+  recorded as Av/Tv, or the dial moved. Check: Playback › DISP shows the mode icon.
 - Strength: sees light and shadow (hard noon shadow, side-lit trees). Exposure fine on
   all 3 with EXIF, so the "black photos" problem looks gone (cause still unconfirmed).
 - Patterns to watch: subject centred with empty space around it; cluttered
-  backgrounds (mug); flat light on early shots. Tv for still life is an odd pick (Av).
+  backgrounds (mug); flat light on early shots.
 - Plan: Week 2 at 1 of 8 (only Learn ticked). Next: the "two steps closer" pairs.
 
 ## 2026-12-01
