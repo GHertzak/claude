@@ -40,7 +40,7 @@ Record changes here as he reports them.
 - In P, turning the front dial (aperture) or rear dial (shutter) switches the camera
   temporarily to Av or Tv behaviour, and EXIF records Av/Tv. It stays that way until he
   presses the mode-dial lock button or changes mode. This explains his Nov 30 shots
-  reading Av/Tv while the dial sat on P (Greg confirmed he never moved the dial).
+  reading Av/Tv while the dial sat on P. Greg confirmed this is what happened (2026-12-01).
 
 ## Known issues
 - **Dust on sensor.** GR series history; GR IV has better seals and a coating, but one
