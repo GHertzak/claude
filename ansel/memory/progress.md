@@ -3,6 +3,13 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-12-01 (histogram)
+- Asked what the playback info means (ISO 200, 18.3mm, f/5.6, 1/2000: the camper shot).
+  Explained each number, the histogram (dark left, bright right, walls = clipping),
+  Highlight Alert (Customize menu D3 › Playback Info. Display, p.141), Detailed Info
+  pages (p.21). Sunny-16 check: his exposure matched bright sun.
+- Next: turn on Highlight Alert; check histograms in Week 2 shooting.
+
 ## 2026-12-01 (review 2)
 - R0000047, concrete wall with a wedge of sun (Nov 30 1:47 pm, f/5.6 1/30 ISO 1000,
   EXIF says Av again). Works: light/shadow diagonal, texture. Fix: wait for a person
