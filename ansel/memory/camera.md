@@ -36,6 +36,12 @@ Record changes here as he reports them.
 - Needs firmware 1.04+. Shared links/QR need a RICOH GR ID (from the Q&A, not verified word for word).
 - Use: a library of more than 3 named looks, swapped into Custom 1–3, and sharing.
 
+## P mode quirk: Program Auto Ex (manual p.54, checked 2026-12-01)
+- In P, turning the front dial (aperture) or rear dial (shutter) switches the camera
+  temporarily to Av or Tv behaviour, and EXIF records Av/Tv. It stays that way until he
+  presses the mode-dial lock button or changes mode. This explains his Nov 30 shots
+  reading Av/Tv while the dial sat on P (Greg confirmed he never moved the dial).
+
 ## Known issues
 - **Dust on sensor.** GR series history; GR IV has better seals and a coating, but one
   reviewer got a spot after 1,200 shots (Fstoppers). Prevention: snug pouch, not a loose

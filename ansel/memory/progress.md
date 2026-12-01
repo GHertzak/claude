@@ -8,6 +8,8 @@ what he did, test results, the recurring problem, next focus.
   EXIF says Av again). Works: light/shadow diagonal, texture. Fix: wait for a person
   to walk into the light. Second texture abstract in a row: a habit to watch.
   Logged in the Photo Log artifact.
+- Solved the P/Av mystery: Program Auto Ex (p.54). Dial never moved (Greg). The wall
+  is in his stairwell, so he can reshoot it with a person in the light any time.
 
 ## 2026-12-01 (review)
 - First photo review: 5 shots. EXIF on 3 (all 2026-11-30, LR iOS edits): camper Av
