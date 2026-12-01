@@ -3,6 +3,15 @@
 Newest first. One entry per session that matters: date (Greg's Central date), week,
 what he did, test results, the recurring problem, next focus.
 
+## 2026-12-01
+- LrC→cloud sync very slow. Gave checklist: read the cloud icon status (top right),
+  keep LrC open + Mac awake + external HD plugged in (LrC builds a Smart Preview per
+  synced photo from the original), keep Lightroom Mobile open on the phone (iOS pauses it
+  in background), sync only a small collection. First sync of many 25 MP DNGs is slow by
+  design. Stuck count: Prefs › Lightroom Sync, hold Option → Rebuild Sync Data (from
+  memory, not verified this session). Unknown: photo count, what the status says.
+- Next: he reports the cloud-icon status text and how many photos are in the collection.
+
 ## 2026-11-30
 - Asked about Squarehood GR IV Glass hood (€75, bayonet on the ring-cap mount, Clear
   or Haze 10% bloom; sold out when checked). Advice: not yet; if bought, Clear not Haze.
